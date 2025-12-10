@@ -1,0 +1,6 @@
+projectKey=simple-apps
+serverUrl=http://172.23.13.112:9000
+serverVersion=25.6.0.109173
+dashboardUrl=http://172.23.13.112:9000/dashboard?id=simple-apps
+ceTaskId=311ba140-859d-4737-86d1-b40101aba246
+ceTaskUrl=http://172.23.13.112:9000/api/ce/task?id=311ba140-859d-4737-86d1-b40101aba246
